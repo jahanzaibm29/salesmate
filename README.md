@@ -16,6 +16,7 @@ One foundation → three apps (editions):
 
 Each app is only a small `business.config.ts` (edition, logo, colour, currency, hints). All logic lives in `foundation/`.
 
+
 ## Shopkeeper flow
 
 1. Enter your **business name** and **tagline**.
