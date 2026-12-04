@@ -1,12 +1,19 @@
 {
-  "name": "kiroo",
+  "name": "salesmate",
+  "private": true,
   "version": "1.0.0",
-  "main": "index.js",
+  "workspaces": [
+    "foundation",
+    "apps/*"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev:pizza": "npm run dev -w apps/pizza-salesmate",
+    "dev:auto": "npm run dev -w apps/auto-parts-salesmate",
+    "build": "npm run build -w apps/general-salesmate && npm run build -w apps/pizza-salesmate && npm run build -w apps/auto-parts-salesmate",
+    "typecheck": "tsc -p foundation --noEmit && tsc -p apps/pizza-salesmate --noEmit && tsc -p apps/auto-parts-salesmate --noEmit && tsc -p apps/general-salesmate --noEmit",
+    "dev:general": "npm run dev -w apps/general-salesmate"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4"
+  }
 }

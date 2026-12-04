@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Typecheck on TS change",
+  "description": "After a TypeScript file in the foundation or apps changes, run the workspace typecheck and fix any errors.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["foundation/src/**/*.ts", "foundation/src/**/*.tsx", "apps/*/src/**/*.ts", "apps/*/src/**/*.tsx"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A TypeScript file was edited. Run `npm run typecheck` from the repo root. If it fails, fix the reported errors without changing behaviour, then run it again until it passes."
+  }
+}

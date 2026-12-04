@@ -1,0 +1,12 @@
+export { SalesMateApp } from './components/SalesMateApp';
+export { ChatScreen } from './components/ChatScreen';
+export { SetupScreen } from './components/SetupScreen';
+export { ProductTable } from './components/ProductTable';
+export { useCatalog } from './hooks/useCatalog';
+export { useModel } from './hooks/useModel';
+export { useChat } from './hooks/useChat';
+export { parseProductsCsv } from './services/csv.service';
+export { searchProducts } from './services/product.service';
+export { buildMessages, notFoundReply } from './services/prompt.service';
+export { loadEngine } from './services/ai.service';
+export type { AppConfig, BusinessConfig, Product, ChatMessage, SearchResult } from './types';

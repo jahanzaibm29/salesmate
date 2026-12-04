@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "name": "Keep foundation business-agnostic",
+  "description": "When foundation code changes, check that no business-specific logic leaked into it.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["foundation/src/**/*"] },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Check the edited foundation file for business-specific content (e.g. pizza, auto parts, shop names, hardcoded prices or currencies). If any exists, move it into the app's business.config.ts or products.csv and make the foundation read it from BusinessConfig instead."
+  }
+}
